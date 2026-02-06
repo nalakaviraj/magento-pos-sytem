@@ -1,0 +1,49 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+        <carriers>
+            <magentopos_pickup>
+                <active>1</active>
+                <title>Store Pickup</title>
+                <name>In-Store Pickup</name>
+                <model>Magentopos\Pos\Model\Carrier\Pickup</model>
+                <sort_order>0</sort_order>
+                <sallowspecific>0</sallowspecific>
+            </magentopos_pickup>
+        </carriers>
+        <payment>
+            <pos_cash>
+                <active>1</active>
+                <title>POS Cash</title>
+                <model>Magentopos\Pos\Model\Payment\Cash</model>
+                <payment_action>authorize_capture</payment_action>
+                <allowspecific>0</allowspecific>
+                <sort_order>10</sort_order>
+            </pos_cash>
+            <pos_card>
+                <active>1</active>
+                <title>POS Card</title>
+                <model>Magentopos\Pos\Model\Payment\Card</model>
+                <payment_action>authorize_capture</payment_action>
+                <allowspecific>0</allowspecific>
+                <sort_order>20</sort_order>
+            </pos_card>
+            <pos_gift>
+                <active>1</active>
+                <title>POS Gift Card</title>
+                <model>Magentopos\Pos\Model\Payment\Gift</model>
+                <payment_action>authorize_capture</payment_action>
+                <allowspecific>0</allowspecific>
+                <sort_order>30</sort_order>
+            </pos_gift>
+            <pos_split>
+                <active>1</active>
+                <title>POS Split Tender</title>
+                <model>Magentopos\Pos\Model\Payment\Split</model>
+                <payment_action>authorize_capture</payment_action>
+                <allowspecific>0</allowspecific>
+                <sort_order>40</sort_order>
+            </pos_split>
+        </payment>
+    </default>
+</config>

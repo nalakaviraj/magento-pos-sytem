@@ -1,0 +1,16 @@
+<?php
+/** @var \Magentopos\Pos\Block\Pos $block */
+?>
+<div
+    id="magentopos-pos-root"
+    data-products-url="<?= $block->escapeUrl($block->getProductsUrl()) ?>"
+    data-api-base="<?= $block->escapeUrl($block->getApiBaseUrl()) ?>"
+    data-login-url="<?= $block->escapeUrl($block->getLoginUrl()) ?>"
+    data-store-name="<?= $block->escapeHtmlAttr($block->getStoreName()) ?>"
+    data-currency="<?= $block->escapeHtmlAttr($block->getCurrencyCode()) ?>"
+></div>
+<script type="text/javascript">
+    require(['magentoposPosApp'], function (app) {
+        app.init('magentopos-pos-root');
+    });
+</script>

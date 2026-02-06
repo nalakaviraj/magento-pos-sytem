@@ -1,0 +1,718 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap');
+
+.pos-index-index .page-main {
+    max-width: 100%;
+    padding: 0;
+}
+
+.pos-index-index .columns {
+    margin: 0;
+}
+
+.pos-index-index .page-title-wrapper {
+    display: none;
+}
+
+#magentopos-pos-root {
+    min-height: 100vh;
+}
+
+.magentopos-pos {
+    --pos-bg: #f3f1ed;
+    --pos-ink: #1b1a16;
+    --pos-ink-soft: #5a564f;
+    --pos-accent: #ff6b3d;
+    --pos-accent-dark: #d85a33;
+    --pos-card: #ffffff;
+    --pos-shadow: 0 22px 45px rgba(34, 30, 24, 0.12);
+    --pos-border: rgba(40, 36, 31, 0.12);
+    --pos-radius: 18px;
+    background: radial-gradient(circle at top left, #fff5ec 0%, #f3f1ed 52%, #e9ecef 100%);
+    color: var(--pos-ink);
+    font-family: 'Space Grotesk', 'DM Mono', sans-serif;
+    min-height: 100vh;
+    padding: 36px 40px 56px;
+}
+
+.magentopos-pos--login {
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+
+.magentopos-pos__login-card {
+    background: #fff;
+    border-radius: 24px;
+    box-shadow: var(--pos-shadow);
+    max-width: 420px;
+    padding: 36px;
+    width: 100%;
+}
+
+.magentopos-pos__login-title {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.magentopos-pos__login-subtitle {
+    color: var(--pos-ink-soft);
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.magentopos-pos__login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.magentopos-pos__login-form input {
+    border: 1px solid var(--pos-border);
+    border-radius: 12px;
+    font-size: 15px;
+    padding: 12px 14px;
+}
+
+.magentopos-pos__header {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.magentopos-pos__nav {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.magentopos-pos__nav button {
+    background: transparent;
+    border: 1px solid var(--pos-border);
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 8px 16px;
+}
+
+.magentopos-pos__nav button.is-active {
+    background: var(--pos-ink);
+    color: #fff;
+}
+
+.magentopos-pos__brand {
+    align-items: center;
+    display: flex;
+    gap: 18px;
+}
+
+.magentopos-pos__brand-mark {
+    align-items: center;
+    background: var(--pos-ink);
+    border-radius: 16px;
+    color: #fff;
+    display: inline-flex;
+    font-size: 18px;
+    font-weight: 700;
+    height: 52px;
+    justify-content: center;
+    letter-spacing: 0.08em;
+    width: 64px;
+}
+
+.magentopos-pos__brand-copy {
+    display: flex;
+    flex-direction: column;
+}
+
+.magentopos-pos__store {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.magentopos-pos__tagline {
+    color: var(--pos-ink-soft);
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.magentopos-pos__status {
+    align-items: center;
+    background: rgba(255, 255, 255, 0.75);
+    border: 1px solid var(--pos-border);
+    border-radius: 999px;
+    box-shadow: 0 12px 24px rgba(27, 26, 22, 0.08);
+    display: flex;
+    gap: 16px;
+    padding: 10px 18px;
+}
+
+.magentopos-pos__pill {
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 6px 12px;
+}
+
+.magentopos-pos__pill.is-online {
+    background: rgba(18, 172, 120, 0.15);
+    color: #0c7c57;
+}
+
+.magentopos-pos__pill.is-offline {
+    background: rgba(206, 56, 56, 0.18);
+    color: #a52a2a;
+}
+
+.magentopos-pos__meta {
+    display: flex;
+    flex-direction: column;
+    font-size: 13px;
+    gap: 4px;
+}
+
+.magentopos-pos__clock {
+    color: var(--pos-ink-soft);
+    font-family: 'DM Mono', monospace;
+    font-size: 13px;
+}
+
+.magentopos-pos__user {
+    align-items: center;
+    display: flex;
+    gap: 10px;
+}
+
+.magentopos-pos__user span {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.magentopos-pos__layout {
+    display: grid;
+    gap: 26px;
+    grid-template-columns: minmax(320px, 1.3fr) minmax(280px, 0.7fr);
+}
+
+.magentopos-pos__layout--wide {
+    grid-template-columns: repeat(2, minmax(280px, 1fr));
+}
+
+.magentopos-pos__panel {
+    background: var(--pos-card);
+    border-radius: var(--pos-radius);
+    box-shadow: var(--pos-shadow);
+    display: flex;
+    flex-direction: column;
+    min-height: 520px;
+    padding: 24px;
+}
+
+.magentopos-pos__panel-head {
+    align-items: baseline;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 18px;
+}
+
+.magentopos-pos__panel-head h2 {
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.magentopos-pos__search {
+    align-items: center;
+    background: #f6f4f1;
+    border-radius: 14px;
+    display: flex;
+    gap: 12px;
+    margin-bottom: 16px;
+    padding: 12px 14px;
+}
+
+.magentopos-pos__search input {
+    background: transparent;
+    border: none;
+    color: var(--pos-ink);
+    flex: 1;
+    font-size: 15px;
+    outline: none;
+}
+
+.magentopos-pos__grid {
+    display: grid;
+    gap: 14px;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    overflow: auto;
+    padding-right: 4px;
+}
+
+.magentopos-pos__card {
+    background: #fff;
+    border: 1px solid rgba(40, 36, 31, 0.12);
+    border-radius: 16px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 12px;
+    text-align: left;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.magentopos-pos__card:hover {
+    box-shadow: 0 18px 32px rgba(27, 26, 22, 0.15);
+    transform: translateY(-2px);
+}
+
+.magentopos-pos__card img {
+    border-radius: 12px;
+    height: 120px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.magentopos-pos__card-body {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.magentopos-pos__card-name {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.magentopos-pos__card-meta {
+    align-items: center;
+    color: var(--pos-ink-soft);
+    display: flex;
+    font-size: 12px;
+    justify-content: space-between;
+}
+
+.magentopos-pos__card-meta strong {
+    color: var(--pos-ink);
+    font-size: 13px;
+}
+
+.magentopos-pos__cart {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-height: 320px;
+    overflow: auto;
+    padding-right: 4px;
+}
+
+.magentopos-pos__cart-item {
+    align-items: center;
+    background: #f7f6f3;
+    border-radius: 14px;
+    display: grid;
+    gap: 12px;
+    grid-template-columns: 1fr auto auto;
+    padding: 12px;
+}
+
+.magentopos-pos__cart-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.magentopos-pos__cart-name {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.magentopos-pos__cart-sku {
+    color: var(--pos-ink-soft);
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+}
+
+.magentopos-pos__cart-actions {
+    align-items: center;
+    display: flex;
+    gap: 6px;
+}
+
+.magentopos-pos__icon {
+    background: #fff;
+    border: 1px solid var(--pos-border);
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    height: 32px;
+    width: 32px;
+}
+
+.magentopos-pos__link {
+    background: transparent;
+    border: none;
+    color: var(--pos-accent-dark);
+    cursor: pointer;
+    font-size: 12px;
+    text-decoration: underline;
+}
+
+.magentopos-pos__qty {
+    font-size: 14px;
+    font-weight: 600;
+    width: 20px;
+    text-align: center;
+}
+
+.magentopos-pos__cart-price {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.magentopos-pos__summary {
+    border-top: 1px solid var(--pos-border);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 16px;
+    padding-top: 16px;
+}
+
+.magentopos-pos__summary-row {
+    display: flex;
+    justify-content: space-between;
+}
+
+.magentopos-pos__summary-row.total {
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.magentopos-pos__field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 10px;
+}
+
+.magentopos-pos__field label {
+    color: var(--pos-ink-soft);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.magentopos-pos__field input,
+.magentopos-pos__section input,
+.magentopos-pos__split-grid input {
+    border: 1px solid var(--pos-border);
+    border-radius: 12px;
+    font-size: 14px;
+    padding: 10px 12px;
+    width: 100%;
+}
+
+.magentopos-pos__success {
+    background: rgba(18, 172, 120, 0.12);
+    border-radius: 10px;
+    color: #0c7c57;
+    font-size: 13px;
+    margin-bottom: 12px;
+    padding: 10px 12px;
+}
+
+.magentopos-pos__muted {
+    color: var(--pos-ink-soft);
+    font-size: 13px;
+    margin: 6px 0 14px;
+}
+
+.magentopos-pos__checkout {
+    display: grid;
+    gap: 10px;
+    grid-template-columns: 1fr 1fr;
+    margin-top: 16px;
+}
+
+.magentopos-pos__primary,
+.magentopos-pos__secondary,
+.magentopos-pos__ghost {
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 12px;
+}
+
+.magentopos-pos__primary {
+    background: var(--pos-accent);
+    border: none;
+    color: #fff;
+}
+
+.magentopos-pos__primary:hover {
+    background: var(--pos-accent-dark);
+}
+
+.magentopos-pos__secondary {
+    background: #fff;
+    border: 1px solid var(--pos-border);
+}
+
+.magentopos-pos__ghost {
+    background: transparent;
+    border: 1px dashed var(--pos-border);
+    color: var(--pos-ink-soft);
+}
+
+.magentopos-pos__primary:disabled,
+.magentopos-pos__secondary:disabled,
+.magentopos-pos__ghost:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.magentopos-pos__quick {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 14px;
+}
+
+.magentopos-pos__quick span {
+    color: var(--pos-ink-soft);
+    font-size: 12px;
+}
+
+.magentopos-pos__split {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.magentopos-pos__split label {
+    color: var(--pos-ink-soft);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.magentopos-pos__split-grid {
+    display: grid;
+    gap: 8px;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.magentopos-pos__section {
+    border-top: 1px solid var(--pos-border);
+    margin-top: 18px;
+    padding-top: 16px;
+}
+
+.magentopos-pos__section h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin: 0 0 10px;
+}
+
+.magentopos-pos__list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.magentopos-pos__list-item {
+    background: #f6f4f1;
+    border: 1px solid var(--pos-border);
+    border-radius: 12px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 10px 12px;
+    text-align: left;
+}
+
+.magentopos-pos__list-item span {
+    color: var(--pos-ink-soft);
+    font-size: 12px;
+}
+
+.magentopos-pos__list-row {
+    align-items: center;
+    background: #f6f4f1;
+    border: 1px solid var(--pos-border);
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 12px;
+}
+
+.magentopos-pos__list-copy {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.magentopos-pos__chip {
+    align-items: center;
+    background: rgba(255, 107, 61, 0.12);
+    border-radius: 12px;
+    display: inline-flex;
+    gap: 8px;
+    padding: 6px 10px;
+    margin-bottom: 10px;
+}
+
+.magentopos-pos__filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.magentopos-pos__filters input {
+    border: 1px solid var(--pos-border);
+    border-radius: 12px;
+    padding: 8px 12px;
+}
+
+.magentopos-pos__stats {
+    display: grid;
+    gap: 12px;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    margin-bottom: 18px;
+}
+
+.magentopos-pos__stat {
+    background: #f6f4f1;
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 12px;
+}
+
+.magentopos-pos__stat span {
+    color: var(--pos-ink-soft);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.magentopos-pos__stat strong {
+    font-size: 16px;
+}
+
+.magentopos-pos__chart {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.magentopos-pos__chart-row {
+    align-items: center;
+    display: grid;
+    gap: 10px;
+    grid-template-columns: 90px 1fr 120px;
+    font-size: 12px;
+}
+
+.magentopos-pos__chart-bar {
+    background: #f0ece6;
+    border-radius: 999px;
+    height: 10px;
+    overflow: hidden;
+}
+
+.magentopos-pos__chart-fill {
+    background: var(--pos-accent);
+    height: 100%;
+}
+
+.magentopos-pos__refund {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.magentopos-pos__refund-meta {
+    color: var(--pos-ink-soft);
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-size: 13px;
+}
+
+.magentopos-pos__refund-item {
+    align-items: center;
+    background: #f6f4f1;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 12px;
+}
+
+.magentopos-pos__refund-input {
+    align-items: center;
+    display: flex;
+    gap: 8px;
+}
+
+.magentopos-pos__refund-input input {
+    max-width: 90px;
+}
+
+.magentopos-pos__error {
+    background: rgba(206, 56, 56, 0.1);
+    border-radius: 10px;
+    color: #a52a2a;
+    font-size: 13px;
+    margin-bottom: 12px;
+    padding: 10px 12px;
+}
+
+.magentopos-pos__empty {
+    color: var(--pos-ink-soft);
+    font-size: 14px;
+    padding: 40px 0;
+    text-align: center;
+}
+
+@media (max-width: 980px) {
+    .magentopos-pos {
+        padding: 24px;
+    }
+
+    .magentopos-pos__layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 640px) {
+    .magentopos-pos__header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .magentopos-pos__panel {
+        padding: 18px;
+    }
+
+    .magentopos-pos__checkout {
+        grid-template-columns: 1fr;
+    }
+
+    .magentopos-pos__split-grid {
+        grid-template-columns: 1fr;
+    }
+}
